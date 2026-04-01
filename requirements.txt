@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pyttsx3
+pydub
+python-multipart
+pytest
+httpx
+transformers
+torch
